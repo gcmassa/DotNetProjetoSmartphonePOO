@@ -1,0 +1,14 @@
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\bin\Debug\net9.0\DotNetProjetoSmartphonePOO.exe
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\bin\Debug\net9.0\DotNetProjetoSmartphonePOO.deps.json
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\bin\Debug\net9.0\DotNetProjetoSmartphonePOO.runtimeconfig.json
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\bin\Debug\net9.0\DotNetProjetoSmartphonePOO.dll
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\bin\Debug\net9.0\DotNetProjetoSmartphonePOO.pdb
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\obj\Debug\net9.0\DotNetProjetoSmartphonePOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\obj\Debug\net9.0\DotNetProjetoSmartphonePOO.AssemblyInfoInputs.cache
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\obj\Debug\net9.0\DotNetProjetoSmartphonePOO.AssemblyInfo.cs
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\obj\Debug\net9.0\DotNetProjetoSmartphonePOO.csproj.CoreCompileInputs.cache
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\obj\Debug\net9.0\DotNetProjetoSmartphonePOO.dll
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\obj\Debug\net9.0\refint\DotNetProjetoSmartphonePOO.dll
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\obj\Debug\net9.0\DotNetProjetoSmartphonePOO.pdb
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\obj\Debug\net9.0\DotNetProjetoSmartphonePOO.genruntimeconfig.cache
+C:\Users\Giancarlo\programacao\DotNetProjetoSmartphonePOO\obj\Debug\net9.0\ref\DotNetProjetoSmartphonePOO.dll
